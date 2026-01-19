@@ -45,17 +45,6 @@ Before you begin, ensure you have the following installed:
    yarn install
    ```
 
-3. **Configure API Key**:
-   
-   Open `src/config/constants.js` and replace `YOUR_API_KEY_HERE` with your OpenWeatherMap API key:
-   
-   ```javascript
-   export const API_CONFIG = {
-     API_KEY: 'your_actual_api_key_here',
-     // ... other config
-   };
-   ```
-
    To get a free API key:
    - Visit [OpenWeatherMap](https://openweathermap.org/api)
    - Sign up for a free account
@@ -99,46 +88,6 @@ npm run ios
 **Web:**
 ```bash
 npm run web
-```
-
-## Project Structure
-
-```
-OpenWeather/
-├── app/                      # Expo Router + Screens
-│   ├── _layout.tsx          # Root layout with providers
-│   ├── index.jsx            # Home route export
-│   ├── home.jsx             # Home screen (main)
-│   ├── forecast.jsx         # Forecast route export
-│   └── forecast-detail.jsx  # Forecast screen (detailed)
-│
-├── src/                     # All source code
-│   ├── components/         # Reusable UI components
-│   │   ├── SearchBar.jsx
-│   │   ├── CurrentWeather.jsx
-│   │   ├── ForecastCard.jsx
-│   │   └── DisplayWather.jsx
-│   │
-│   ├── context/            # State management
-│   │   └── WeatherContext.js
-│   │
-│   ├── services/           # External services & APIs
-│   │   └── api/
-│   │       └── weatherApi.js
-│   │
-│   ├── utils/              # Helper functions
-│   │   └── helpers.js
-│   │
-│   └── config/             # Configuration
-│       └── constants.js
-│
-├── assets/                 # Static assets
-│   └── images/
-│
-└── Configuration Files
-    ├── package.json
-    ├── app.json
-    └── README.md
 ```
 
 ## Usage
@@ -251,31 +200,10 @@ npm install
 expo start --clear
 ```
 
-## Future Enhancements
-
-Potential features to add:
-- [ ] Current location weather
-- [ ] Temperature unit toggle (Celsius/Fahrenheit)
-- [ ] Favorite cities list
-- [ ] Weather alerts and notifications
-- [ ] Dark mode support
-- [ ] Extended 7-day forecast
-- [ ] Weather maps and radar
-- [ ] Offline caching
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
 ## License
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## Acknowledgments
-
-- Weather data provided by [OpenWeatherMap](https://openweathermap.org/)
-- Icons from [Expo Vector Icons](https://icons.expo.fyi/)
-- Built with [React Native](https://reactnative.dev/) and [Expo](https://expo.dev/)
 
 ## Support
 
