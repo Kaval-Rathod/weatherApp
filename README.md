@@ -2,6 +2,11 @@
 
 A simple and elegant mobile weather application built with React Native and Expo that displays current weather conditions and 5-day forecasts using the OpenWeatherMap API.
 
+<img width="385" height="859" alt="image" src="https://github.com/user-attachments/assets/d7b2fea6-5c48-44eb-b150-2fbe2c737f17" />
+<img width="385" height="859" alt="image" src="https://github.com/user-attachments/assets/7d11f4ce-660e-4eb9-8b78-f759dc0a23cb" />
+<img width="385" height="859" alt="image" src="https://github.com/user-attachments/assets/e681fb0c-409e-449f-a15c-f5bd24a22668" />
+
+
 ## Features
 
 - 🔍 **City Search**: Search for weather in any city worldwide
